@@ -14,7 +14,7 @@ Si votre prénom est Jean-Luc ou votre nom Reichmann, un message spécial s'affi
 
 Si vous êtes Jean-Luc Reichmann, un message vous souhaite la bienvenue en tant que véritable étoile de la télévision française.
 
-Vous pouvez le tester 
+Vous pouvez le tester sur le site "https://12coupsdeminuit.gaillard-camille.com/pages/formulaire_gloire.html"
 
 ## Lancer le site
 
